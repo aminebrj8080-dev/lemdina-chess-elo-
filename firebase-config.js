@@ -1,5 +1,5 @@
 const firebaseConfig = {
-  apiKey: "AIzaSyBQH-c7CShqH-y-1A-NLZBIN9mGX3m__ek",
+  apiKey: "",
   authDomain: "lemdina-chess.firebaseapp.com",
   projectId: "lemdina-chess",
   storageBucket: "lemdina-chess.firebasestorage.app",
